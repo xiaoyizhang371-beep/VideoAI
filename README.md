@@ -4,23 +4,6 @@ VideoAI 是一个面向长视频内容理解的 Video Agent 项目。用户上�
 
 项目采用 Vue 3 + Spring Boot 3.5 + RocketMQ + Redis + MySQL + MinIO + Qdrant 的组合，重点解决长视频分析中的大文件上传、异步处理、断点恢复、证据检索、模型调用成本控制和结果可追溯问题。
 
-## 项目预览
-
-登录与注册
-
-![登录与注册](docs/images/login-register.png)
-
-视频工作台
-
-![视频工作台](docs/images/video-library.png)
-
-Agent 目标输入
-
-![Agent 目标输入](docs/images/agent-compose.png)
-
-Agent 分析结果
-
-![Agent 分析结果](docs/images/agent-result.png)
 
 ## 核心功能
 
